@@ -167,5 +167,5 @@ def writeToFile(defined_time_zone, event_title, location, description, emergency
             file.write(
                 f"\n----------------------------------------------\nEMERGENCY ALERT:\n[{defined_time_zone}] {event_title} at ({location}).\n Description: {description}\n----------------------------------------------\n")
 
-
-main()
+if __name__ == "__main__":
+    main()
