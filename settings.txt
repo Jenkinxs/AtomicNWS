@@ -1,0 +1,10 @@
+desired_alerts = "Tornado Warning", "Tornado Watch", "Severe Thunderstorm Warning", "Hurricane Warning"
+emergency_alerts = "Tornado Warning", "Hurricane Warning"
+timezone = "America/New_York"
+time_within = 30
+state = "CO"
+write_to_file = "false"
+play_sound = "false"
+
+##Make sure that the desired_alerts specified match the syntax of the official NWS' usage. 
+##An alert dictionary is provided in the Alerts.txt file.

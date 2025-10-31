@@ -1,0 +1,2018 @@
+[2025-05-19 21:49:00] Severe Thunderstorm Warning at (Grayson, TX)
+[2025-05-19 21:48:00] Severe Thunderstorm Warning at (Christian, MO; Douglas, MO; Ozark, MO; Taney, MO; Webster, MO; Wright, MO)
+[2025-05-19 21:48:00] Severe Thunderstorm Warning at (Le Flore, OK)
+[2025-05-19 21:46:00] Tornado Watch at (Atchison, KS; Doniphan, KS; Atchison, MO; Holt, MO)
+[2025-05-19 21:46:00] Tornado Watch at (Johnson, KS; Leavenworth, KS; Linn, KS; Miami, KS; Wyandotte, KS; Andrew, MO; Bates, MO; Buchanan, MO; Caldwell, MO; Carroll, MO; Cass, MO; Clay, MO; Clinton, MO; Daviess, MO; DeKalb, MO; Gentry, MO; Henry, MO; Jackson, MO; Johnson, MO; Lafayette, MO; Livingston, MO; Nodaway, MO; Pettis, MO; Platte, MO; Ray, MO; Saline, MO; Worth, MO)
+[2025-05-19 21:45:00] Severe Thunderstorm Warning at (Doniphan, KS; Andrew, MO; Buchanan, MO; Clay, MO; Clinton, MO; DeKalb, MO; Holt, MO; Nodaway, MO; Platte, MO)
+[2025-05-19 21:44:00] Severe Thunderstorm Warning at (Cooke, TX; Grayson, TX)
+[2025-05-19 21:44:00] Severe Thunderstorm Warning at (Trego, KS)
+[2025-05-19 21:44:00] Severe Thunderstorm Warning at (Ellis, KS; Ness, KS; Pawnee, KS; Rush, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:43:00] Tornado Warning at (Iron, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Southern Washington County in east central Missouri...
+Northwestern Iron County in southeastern Missouri...
+
+* Until 930 PM CDT.
+
+* At 843 PM CDT, a severe thunderstorm capable of producing a
+tornado was located near Bixby, or 21 miles west of Ironton,
+moving north at 30 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Irondale, Courtois, Bixby, Caledonia, Belgrade and Shirley.
+----------------------------------------------
+[2025-05-19 21:42:00] Severe Thunderstorm Warning at (Boone, MO; Callaway, MO; Osage, MO)
+[2025-05-19 21:41:00] Severe Thunderstorm Warning at (St. Charles, MO; St. Louis, MO; St. Louis City, MO)
+[2025-05-19 21:40:00] Severe Thunderstorm Warning at (Cooper, MO; Howard, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:39:00] Tornado Warning at (Buchanan, MO).
+ Description: At 838 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Agency, or near St. Joseph, moving east at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed. Damage
+to roofs, windows, and vehicles will occur.  Tree damage is
+likely.
+
+Locations impacted include...
+St. Joseph and Agency.
+
+This includes the following highways...
+Interstate 29 between mile markers 40 and 46.
+Interstate 229 between mile markers 0 and 2.
+----------------------------------------------
+[2025-05-19 21:39:00] Severe Thunderstorm Warning at (Stone, MO)
+[2025-05-19 21:39:00] Severe Thunderstorm Warning at (McCurtain, OK)
+[2025-05-19 21:39:00] Severe Thunderstorm Warning at (Christian, MO; Taney, MO)
+[2025-05-19 21:39:00] Severe Thunderstorm Warning at (Cole, MO; Moniteau, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:38:00] Tornado Warning at (Franklin, AR).
+ Description: At 837 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 3 miles west of Altus, moving east at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed. Damage
+to roofs, windows, and vehicles will occur.  Tree damage is
+likely.
+
+Locations in or near the path include...
+Altus...                          Denning...
+Etna...                           Alix...
+Wiederkehr Village...             Meg...
+Ozark...
+
+This includes Interstate 40 in Arkansas between mile markers 39 and
+42.
+----------------------------------------------
+[2025-05-19 21:38:00] Severe Thunderstorm Warning at (Johnson, KS; Leavenworth, KS; Wyandotte, KS; Clay, MO; Platte, MO)
+[2025-05-19 21:38:00] Tornado Watch at (Allen, KS; Butler, KS; Chase, KS; Chautauqua, KS; Cowley, KS; Elk, KS; Greenwood, KS; Harvey, KS; Labette, KS; Marion, KS; Montgomery, KS; Neosho, KS; Sedgwick, KS; Sumner, KS; Wilson, KS; Woodson, KS)
+[2025-05-19 21:37:00] Severe Thunderstorm Warning at (St. Charles, MO; St. Louis, MO; St. Louis City, MO)
+[2025-05-19 21:35:00] Severe Thunderstorm Warning at (Cooke, TX; Grayson, TX)
+[2025-05-19 21:35:00] Tornado Watch at (Anderson, KS; Coffey, KS; Douglas, KS; Franklin, KS; Jefferson, KS; Lyon, KS; Osage, KS)
+[2025-05-19 21:35:00] Tornado Watch at (Brown, KS; Jackson, KS; Morris, KS; Shawnee, KS; Wabaunsee, KS)
+[2025-05-19 21:35:00] Severe Thunderstorm Warning at (Washington, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:34:00] Tornado Warning at (Buchanan, MO).
+ Description: At 834 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Agency, or near St. Joseph, moving east at 30 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed. Damage
+to roofs, windows, and vehicles will occur.  Tree damage is
+likely.
+
+Locations impacted include...
+St. Joseph and Agency.
+
+This includes the following highways...
+Interstate 29 between mile markers 39 and 48.
+Interstate 229 between mile markers 0 and 4.
+----------------------------------------------
+[2025-05-19 21:34:00] Severe Thunderstorm Warning at (Grayson, TX)
+[2025-05-19 21:34:00] Severe Thunderstorm Warning at (Johnson, AR; Logan, AR; Newton, AR)
+[2025-05-19 21:33:00] Severe Thunderstorm Warning at (St. Charles, MO; St. Louis, MO; St. Louis City, MO)
+[2025-05-19 21:33:00] Severe Thunderstorm Warning at (Cooper, MO; Howard, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:31:00] Tornado Warning at (Carroll, AR).
+ Description: The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been allowed to expire.
+
+A Tornado Watch remains in effect until 200 AM CDT for northwestern
+Arkansas.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will relay your report to the National Weather Service
+Tulsa.
+
+Remember, a Severe Thunderstorm Warning still remains in effect for
+Carroll County until 9 PM CDT.
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:30:00] Tornado Warning at (Franklin, AR).
+ Description: TORTSA
+
+The National Weather Service in Tulsa has issued a
+
+* Tornado Warning for...
+Southern Franklin County in west central Arkansas...
+
+* Until 900 PM CDT.
+
+* At 830 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 5 miles north of Ratcliff, moving east at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows, and vehicles will occur.  Tree
+damage is likely.
+
+* Locations in or near the path include...
+Altus...                          Denning...
+Etna...                           Alix...
+Peter Pender...                   Wiederkehr Village...
+Cecil...                          Meg...
+Branch...                         Ozark...
+
+This includes Interstate 40 in Arkansas between mile markers 39 and
+42.
+----------------------------------------------
+[2025-05-19 21:30:00] Severe Thunderstorm Warning at (Atchison, KS; Johnson, KS; Leavenworth, KS; Wyandotte, KS; Platte, MO)
+[2025-05-19 21:28:00] Severe Thunderstorm Warning at (Carroll, AR; Crawford, AR; Franklin, AR; Madison, AR; Washington, AR)
+[2025-05-19 21:28:00] Tornado Watch at (Bourbon, KS; Cherokee, KS; Crawford, KS; Barton, MO; Benton, MO; Cedar, MO; Dade, MO; Hickory, MO; Jasper, MO; Lawrence, MO; McDonald, MO; Newton, MO; Polk, MO; St. Clair, MO; Vernon, MO)
+[2025-05-19 21:28:00] Tornado Watch at (Barry, MO; Camden, MO; Christian, MO; Dallas, MO; Douglas, MO; Greene, MO; Laclede, MO; Morgan, MO; Ozark, MO; Stone, MO; Taney, MO; Webster, MO; Wright, MO)
+[2025-05-19 21:28:00] Tornado Watch at (Barry, MO; Camden, MO; Christian, MO; Dallas, MO; Douglas, MO; Greene, MO; Laclede, MO; Morgan, MO; Ozark, MO; Stone, MO; Taney, MO; Webster, MO; Wright, MO)
+[2025-05-19 21:28:00] Tornado Watch at (Dent, MO; Howell, MO; Maries, MO; Miller, MO; Oregon, MO; Phelps, MO; Pulaski, MO; Shannon, MO; Texas, MO)
+[2025-05-19 21:27:00] Severe Thunderstorm Warning at (Barry, MO)
+[2025-05-19 21:27:00] Severe Thunderstorm Warning at (Christian, MO; Stone, MO; Taney, MO)
+[2025-05-19 21:27:00] Severe Thunderstorm Warning at (Cole, MO; Moniteau, MO)
+[2025-05-19 21:27:00] Severe Thunderstorm Warning at (Crawford, AR; Franklin, AR; Sebastian, AR; Le Flore, OK; Sequoyah, OK)
+[2025-05-19 21:26:00] Tornado Watch at (Alexander, IL; Franklin, IL; Jackson, IL; Jefferson, IL; Johnson, IL; Perry, IL; Pulaski, IL; Union, IL; Williamson, IL; Bollinger, MO; Butler, MO; Cape Girardeau, MO; Carter, MO; Mississippi, MO; New Madrid, MO; Perry, MO; Ripley, MO; Scott, MO; Stoddard, MO; Wayne, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:26:00] Tornado Warning at (Buchanan, MO).
+ Description: TOREAX
+
+The National Weather Service in Pleasant Hill has issued a
+
+* Tornado Warning for...
+Central Buchanan County in northwestern Missouri...
+
+* Until 900 PM CDT.
+
+* At 826 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Elwood, moving northeast at 20 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows, and vehicles will occur.  Tree
+damage is likely.
+
+* Locations impacted include...
+St. Joseph and Agency.
+
+This includes the following highways...
+Interstate 29 between mile markers 39 and 49.
+Interstate 229 between mile markers 0 and 5.
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:26:00] Tornado Warning at (Platte, MO).
+ Description: TOREAX
+
+The National Weather Service in Pleasant Hill has issued a
+
+* Tornado Warning for...
+Northeastern Platte County in west central Missouri...
+
+* Until 900 PM CDT.
+
+* At 826 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Weston, moving east at 25 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows, and vehicles will occur.  Tree
+damage is likely.
+
+* Locations impacted include...
+Dearborn, Camden Point, and Ridgely.
+
+This includes Interstate 29 between mile markers 25 and 30.
+----------------------------------------------
+[2025-05-19 21:26:00] Tornado Watch at (Bond, IL; Calhoun, IL; Clinton, IL; Fayette, IL; Greene, IL; Jersey, IL; Macoupin, IL; Madison, IL; Marion, IL; Monroe, IL; Montgomery, IL; Randolph, IL; St. Clair, IL; Washington, IL; Audrain, MO; Boone, MO; Callaway, MO; Cole, MO; Crawford, MO; Franklin, MO; Gasconade, MO; Iron, MO; Jefferson, MO; Lincoln, MO; Madison, MO; Moniteau, MO; Monroe, MO; Montgomery, MO; Osage, MO; Pike, MO; Ralls, MO; Reynolds, MO; St. Charles, MO; Ste. Genevieve, MO; St. Francois, MO; St. Louis, MO; Warren, MO; Washington, MO; St. Louis City, MO)
+[2025-05-19 21:25:00] Severe Thunderstorm Warning at (Monroe, IL; Jefferson, MO)
+[2025-05-19 21:25:00] Severe Thunderstorm Warning at (Miller, MO; Morgan, MO)
+[2025-05-19 21:24:00] Severe Thunderstorm Warning at (McCurtain, OK)
+[2025-05-19 21:22:00] Severe Thunderstorm Warning at (Doniphan, KS; Andrew, MO; Buchanan, MO; Clay, MO; Clinton, MO; DeKalb, MO; Holt, MO; Nodaway, MO; Platte, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:21:00] Tornado Warning at (Crawford, AR; Franklin, AR; Sebastian, AR).
+ Description: The tornado threat has diminished and the Tornado Warning has been
+cancelled. However, large hail and damaging winds remain likely and a
+Severe Thunderstorm Warning remains in effect for the area.
+
+A Tornado Watch remains in effect until 200 AM CDT for northwestern
+and west central Arkansas. A Tornado Watch also remains in effect
+until 200 AM CDT for northwestern and west central Arkansas.
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:00:00] Tornado Warning at (Washington, MO).
+ Description: At 900 PM CDT, a tornado producing storm was located 7 miles east of
+Courtois, or 15 miles southwest of Potosi, moving north at 30 mph.
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Irondale, Shirley and Belgrade.
+----------------------------------------------
+[2025-05-19 22:00:00] Severe Thunderstorm Warning at (Boone, MO; Callaway, MO; Osage, MO)
+[2025-05-19 22:00:00] Severe Thunderstorm Warning at (Franklin, AR; Sebastian, AR; Le Flore, OK)
+[2025-05-19 22:00:00] Severe Thunderstorm Warning at (Barton, KS; Russell, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 21:58:00] Tornado Warning at (Iron, MO; Washington, MO).
+ Description: At 858 PM CDT, a tornado producing storm was located 7 miles east of
+Courtois, or 16 miles southwest of Potosi, moving north at 30 mph.
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Irondale, Shirley and Belgrade.
+----------------------------------------------
+[2025-05-19 21:57:00] Severe Thunderstorm Warning at (Grayson, TX)
+[2025-05-19 21:57:00] Tornado Watch at (Collin, TX; Cooke, TX; Denton, TX; Fannin, TX; Grayson, TX; Jack, TX; Lamar, TX; Montague, TX; Palo Pinto, TX; Parker, TX; Stephens, TX; Wise, TX; Young, TX)
+[2025-05-19 21:55:00] Severe Thunderstorm Warning at (St. Charles, MO; St. Louis, MO; St. Louis City, MO)
+[2025-05-19 21:55:00] Severe Thunderstorm Warning at (Bryan, OK)
+[2025-05-19 21:52:00] Severe Thunderstorm Warning at (Logan, AR; Montgomery, AR; Polk, AR; Scott, AR; Yell, AR)
+[2025-05-19 21:51:00] Severe Thunderstorm Warning at (Doniphan, KS; Andrew, MO; Buchanan, MO; Caldwell, MO; Clay, MO; Clinton, MO; DeKalb, MO; Gentry, MO; Platte, MO; Ray, MO)
+[2025-05-19 21:50:00] Severe Thunderstorm Warning at (Cole, MO)
+[2025-05-19 21:50:00] Severe Thunderstorm Warning at (Moniteau, MO)
+[2025-05-19 21:50:00] Tornado Watch at (Bourbon, KS; Cherokee, KS; Crawford, KS; Barton, MO; Benton, MO; Cedar, MO; Dade, MO; Hickory, MO; Jasper, MO; Lawrence, MO; McDonald, MO; Newton, MO; Polk, MO; St. Clair, MO; Vernon, MO)
+[2025-05-19 21:50:00] Tornado Watch at (Barry, MO; Camden, MO; Christian, MO; Dallas, MO; Dent, MO; Douglas, MO; Greene, MO; Howell, MO; Laclede, MO; Maries, MO; Miller, MO; Morgan, MO; Oregon, MO; Ozark, MO; Phelps, MO; Pulaski, MO; Shannon, MO; Stone, MO; Taney, MO; Texas, MO; Webster, MO; Wright, MO)
+[2025-05-19 21:50:00] Severe Thunderstorm Warning at (Sequoyah, OK)
+[2025-05-19 21:50:00] Severe Thunderstorm Warning at (Crawford, AR; Franklin, AR; Sebastian, AR; Le Flore, OK)
+[2025-05-19 22:17:00] Tornado Watch at (Atoka, OK; Bryan, OK; Coal, OK; Johnston, OK; Love, OK; Marshall, OK)
+[2025-05-19 22:17:00] Tornado Watch at (Atoka, OK; Bryan, OK; Coal, OK; Johnston, OK; Love, OK; Marshall, OK)
+[2025-05-19 22:16:00] Severe Thunderstorm Warning at (St. Charles, MO; St. Louis, MO; St. Louis City, MO)
+[2025-05-19 22:13:00] Severe Thunderstorm Warning at (Le Flore, OK)
+[2025-05-19 22:12:00] Severe Thunderstorm Warning at (Christian, MO; Taney, MO)
+[2025-05-19 22:12:00] Severe Thunderstorm Warning at (Douglas, MO; Ozark, MO; Webster, MO; Wright, MO)
+[2025-05-19 22:10:00] Severe Thunderstorm Warning at (Andrew, MO; Buchanan, MO; Caldwell, MO; Clay, MO; Clinton, MO; DeKalb, MO; Gentry, MO; Platte, MO; Ray, MO)
+[2025-05-19 22:10:00] Severe Thunderstorm Warning at (Doniphan, KS)
+[2025-05-19 22:07:00] Severe Thunderstorm Warning at (Johnson, KS; Leavenworth, KS; Wyandotte, KS; Clay, MO; Platte, MO)
+[2025-05-19 22:38:00] Severe Thunderstorm Warning at (Montgomery, AR; Polk, AR; Scott, AR; Yell, AR)
+[2025-05-19 22:36:00] Severe Thunderstorm Warning at (Bryan, OK)
+[2025-05-19 22:36:00] Severe Thunderstorm Warning at (Clay, MO)
+[2025-05-19 22:36:00] Severe Thunderstorm Warning at (Caldwell, MO; Clinton, MO; Daviess, MO; DeKalb, MO; Gentry, MO; Ray, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:35:00] Tornado Warning at (Crawford, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Northwestern Crawford County in east central Missouri...
+
+* Until 1015 PM CDT.
+
+* At 935 PM CDT, a severe thunderstorm capable of producing a
+tornado was located over Cuba, moving north at 20 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Cuba, Bourbon, Leasburg, St. Cloud and Oak Hill.
+
+This includes Interstate 44 in Missouri between exits 208 and 218.
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:34:00] Tornado Warning at (Adams, IL; Pike, IL; Marion, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Southwestern Adams County in west central Illinois...
+Northwestern Pike County in west central Illinois...
+Southeastern Marion County in northeastern Missouri...
+
+* Until 1015 PM CDT.
+
+* At 934 PM CDT, a severe thunderstorm capable of producing a
+tornado was located over Hannibal, moving northeast at 25 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Quincy, Hannibal, Palmyra, Quincy Regional Airport, Payson, Fall
+Creek, Adams, Burton, Liberty, Richfield, Plainville, Marblehead
+and Seehorn.
+
+This includes the following highways...
+Interstate 72 near exit 4.
+Interstate 172 between exits 2 and 15.
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:33:00] Tornado Warning at (Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Central Washington County in east central Missouri...
+
+* Until 1015 PM CDT.
+
+* At 933 PM CDT, a severe thunderstorm capable of producing a
+tornado was located 8 miles southwest of Potosi, moving north at
+35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* This tornado will be near...
+Potosi around 945 PM CDT.
+
+Other locations impacted by the tornado include Belgrade, Shirley,
+Latty and Cadet.
+
+This includes the following State Parks...
+Washington State Park.
+----------------------------------------------
+[2025-05-19 22:33:00] Severe Thunderstorm Warning at (McCurtain, OK; Red River, TX)
+[2025-05-19 22:32:00] Severe Thunderstorm Warning at (Conway, AR; Logan, AR; Perry, AR; Pope, AR; Van Buren, AR; Yell, AR)
+[2025-05-19 22:28:00] Severe Thunderstorm Warning at (Franklin, AR; Sebastian, AR; Le Flore, OK)
+[2025-05-19 22:28:00] Severe Thunderstorm Warning at (Adams, IL; Pike, IL; Marion, MO; Ralls, MO)
+[2025-05-19 22:28:00] Tornado Watch at (Barry, MO; Camden, MO; Christian, MO; Dallas, MO; Greene, MO; Morgan, MO; Stone, MO)
+[2025-05-19 22:28:00] Tornado Watch at (Dent, MO; Douglas, MO; Howell, MO; Laclede, MO; Maries, MO; Miller, MO; Oregon, MO; Ozark, MO; Phelps, MO; Pulaski, MO; Shannon, MO; Taney, MO; Texas, MO; Webster, MO; Wright, MO)
+[2025-05-19 22:27:00] Severe Thunderstorm Warning at (Douglas, MO; Howell, MO; Ozark, MO; Texas, MO; Wright, MO)
+[2025-05-19 22:27:00] Severe Thunderstorm Warning at (Barton, KS; Russell, KS)
+[2025-05-19 22:25:00] Severe Thunderstorm Warning at (Baxter, AR; Johnson, AR; Logan, AR; Marion, AR; Newton, AR; Pope, AR; Searcy, AR; Van Buren, AR)
+[2025-05-19 22:23:00] Severe Thunderstorm Warning at (Caldwell, MO; Clay, MO; Clinton, MO; Daviess, MO; DeKalb, MO; Gentry, MO; Ray, MO)
+[2025-05-19 22:23:00] Tornado Watch at (Coal, OK; Johnston, OK; Love, OK; Marshall, OK)
+[2025-05-19 22:23:00] Tornado Watch at (Atoka, OK; Bryan, OK)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:48:00] Tornado Warning at (Adams, IL).
+ Description: At 948 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Fall Creek, or 8 miles northeast of Hannibal,
+moving northeast at 30 mph.
+
+HAZARD...Tornado and ping pong ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Quincy, Quincy Regional Airport, Payson, Fall Creek, Adams,
+Burton, Liberty, Richfield, Plainville and Marblehead.
+
+This includes Interstate 172 between exits 2 and 15.
+----------------------------------------------
+[2025-05-19 22:47:00] Severe Thunderstorm Warning at (Ralls, MO)
+[2025-05-19 22:47:00] Severe Thunderstorm Warning at (Adams, IL; Pike, IL; Marion, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:48:00] Tornado Warning at (Adams, IL).
+ Description: At 948 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Fall Creek, or 8 miles northeast of Hannibal,
+moving northeast at 30 mph.
+
+HAZARD...Tornado and ping pong ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Quincy, Quincy Regional Airport, Payson, Fall Creek, Adams,
+Burton, Liberty, Richfield, Plainville and Marblehead.
+
+This includes Interstate 172 between exits 2 and 15.
+----------------------------------------------
+[2025-05-19 22:47:00] Severe Thunderstorm Warning at (Ralls, MO)
+[2025-05-19 22:47:00] Severe Thunderstorm Warning at (Adams, IL; Pike, IL; Marion, MO)
+[2025-05-19 22:56:00] Severe Thunderstorm Warning at (Barton, KS; Russell, KS)
+[2025-05-19 22:56:00] Severe Thunderstorm Warning at (Barton, KS; Russell, KS)
+[2025-05-19 22:56:00] Severe Thunderstorm Warning at (Barton, KS; Russell, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:54:00] Tornado Warning at (Washington, MO).
+ Description: At 954 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Old Mines, or 5 miles north of Potosi, moving north
+at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+This tornado will be near...
+Potosi around 945 PM CDT.
+
+Other locations impacted by the tornado include Latty.
+
+This includes the following State Parks...
+Washington State Park.
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:54:00] Tornado Warning at (Washington, MO).
+ Description: At 954 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Old Mines, or 5 miles north of Potosi, moving north
+at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+This tornado will be near...
+Potosi around 945 PM CDT.
+
+Other locations impacted by the tornado include Latty.
+
+This includes the following State Parks...
+Washington State Park.
+----------------------------------------------
+[2025-05-19 23:00:00] Severe Thunderstorm Warning at (Adams, IL; Pike, IL)
+[2025-05-19 23:00:00] Severe Thunderstorm Warning at (Marion, MO)
+[2025-05-19 23:00:00] Tornado Watch at (Caldwell, MO; Carroll, MO; Clay, MO; Clinton, MO; Daviess, MO; DeKalb, MO; Gentry, MO; Jackson, MO; Johnson, MO; Lafayette, MO; Livingston, MO; Pettis, MO; Ray, MO; Saline, MO; Worth, MO)
+[2025-05-19 23:00:00] Tornado Watch at (Johnson, KS; Leavenworth, KS; Linn, KS; Miami, KS; Wyandotte, KS; Andrew, MO; Bates, MO; Buchanan, MO; Cass, MO; Henry, MO; Nodaway, MO; Platte, MO)
+[2025-05-19 22:56:00] Severe Thunderstorm Warning at (Barton, KS; Russell, KS)
+[2025-05-19 22:56:00] Severe Thunderstorm Warning at (Baxter, AR; Johnson, AR; Logan, AR; Marion, AR; Newton, AR; Pope, AR; Searcy, AR; Van Buren, AR)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:54:00] Tornado Warning at (Washington, MO).
+ Description: At 954 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Old Mines, or 5 miles north of Potosi, moving north
+at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+This tornado will be near...
+Potosi around 945 PM CDT.
+
+Other locations impacted by the tornado include Latty.
+
+This includes the following State Parks...
+Washington State Park.
+----------------------------------------------
+[2025-05-19 23:02:00] Severe Thunderstorm Warning at (Dent, MO; Howell, MO; Oregon, MO; Shannon, MO; Texas, MO)
+[2025-05-19 23:02:00] Severe Thunderstorm Warning at (Caldwell, MO; Daviess, MO; Ray, MO)
+[2025-05-19 23:02:00] Severe Thunderstorm Warning at (DeKalb, MO; Gentry, MO)
+[2025-05-19 23:01:00] Severe Thunderstorm Warning at (Jersey, IL; Madison, IL; St. Charles, MO; St. Louis, MO)
+[2025-05-19 23:00:00] Severe Thunderstorm Warning at (Adams, IL; Pike, IL)
+[2025-05-19 23:00:00] Severe Thunderstorm Warning at (Marion, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:04:00] Tornado Warning at (Washington, MO).
+ Description: At 1004 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Old Mines, or 9 miles north of Potosi, moving north
+at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Richwoods and Old Mines.
+----------------------------------------------
+[2025-05-19 23:02:00] Severe Thunderstorm Warning at (Dent, MO; Howell, MO; Oregon, MO; Shannon, MO; Texas, MO)
+[2025-05-19 23:02:00] Severe Thunderstorm Warning at (Caldwell, MO; Daviess, MO; Ray, MO)
+[2025-05-19 23:02:00] Severe Thunderstorm Warning at (DeKalb, MO; Gentry, MO)
+[2025-05-19 23:01:00] Severe Thunderstorm Warning at (Jersey, IL; Madison, IL; St. Charles, MO; St. Louis, MO)
+[2025-05-19 23:00:00] Severe Thunderstorm Warning at (Adams, IL; Pike, IL)
+[2025-05-19 23:00:00] Severe Thunderstorm Warning at (Marion, MO)
+[2025-05-19 23:00:00] Tornado Watch at (Caldwell, MO; Carroll, MO; Clay, MO; Clinton, MO; Daviess, MO; DeKalb, MO; Gentry, MO; Jackson, MO; Johnson, MO; Lafayette, MO; Livingston, MO; Pettis, MO; Ray, MO; Saline, MO; Worth, MO)
+[2025-05-19 23:00:00] Tornado Watch at (Johnson, KS; Leavenworth, KS; Linn, KS; Miami, KS; Wyandotte, KS; Andrew, MO; Bates, MO; Buchanan, MO; Cass, MO; Henry, MO; Nodaway, MO; Platte, MO)
+[2025-05-19 22:56:00] Severe Thunderstorm Warning at (Barton, KS; Russell, KS)
+[2025-05-19 22:56:00] Severe Thunderstorm Warning at (Baxter, AR; Johnson, AR; Logan, AR; Marion, AR; Newton, AR; Pope, AR; Searcy, AR; Van Buren, AR)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:54:00] Tornado Warning at (Washington, MO).
+ Description: At 954 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Old Mines, or 5 miles north of Potosi, moving north
+at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+This tornado will be near...
+Potosi around 945 PM CDT.
+
+Other locations impacted by the tornado include Latty.
+
+This includes the following State Parks...
+Washington State Park.
+----------------------------------------------
+[2025-05-19 22:50:00] Severe Thunderstorm Warning at (Caldwell, MO; Daviess, MO; DeKalb, MO; Gentry, MO; Ray, MO)
+[2025-05-19 22:50:00] Severe Thunderstorm Warning at (Clinton, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 22:48:00] Tornado Warning at (Adams, IL).
+ Description: At 948 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Fall Creek, or 8 miles northeast of Hannibal,
+moving northeast at 30 mph.
+
+HAZARD...Tornado and ping pong ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Quincy, Quincy Regional Airport, Payson, Fall Creek, Adams,
+Burton, Liberty, Richfield, Plainville and Marblehead.
+
+This includes Interstate 172 between exits 2 and 15.
+----------------------------------------------
+[2025-05-19 22:47:00] Severe Thunderstorm Warning at (Ralls, MO)
+[2025-05-19 22:47:00] Severe Thunderstorm Warning at (Adams, IL; Pike, IL; Marion, MO)
+[2025-05-19 22:38:00] Severe Thunderstorm Warning at (Montgomery, AR; Polk, AR; Scott, AR; Yell, AR)
+[2025-05-19 23:15:00] Severe Thunderstorm Warning at (St. Louis, MO)
+[2025-05-19 23:15:00] Severe Thunderstorm Warning at (Jersey, IL; Madison, IL; St. Charles, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:14:00] Tornado Warning at (Washington, MO).
+ Description: The Tornado Warning that was previously in effect has been reissued
+for Washington County, Jefferson County, and Franklin County and is
+in effect until 1100 PM CDT. Please refer to that bulletin for the
+latest severe weather information.
+
+A Tornado Watch remains in effect until 300 AM CDT Tuesday for a
+portion of east central Missouri.
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:13:00] Tornado Warning at (Franklin, MO; Jefferson, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Southeastern Franklin County in east central Missouri...
+West Central Jefferson County in east central Missouri...
+Northeastern Washington County in east central Missouri...
+
+* Until 1100 PM CDT.
+
+* At 1013 PM CDT, a severe thunderstorm capable of producing a
+tornado was located 5 miles southeast of Richwoods, or 11 miles
+north of Potosi, moving north at 25 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* This tornado will be near...
+Richwoods around 1020 PM CDT.
+
+Other locations impacted by the tornado include Fletcher, Grubville,
+Oermann and Morse Mill.
+----------------------------------------------
+[2025-05-19 23:13:00] Tornado Watch at (Dent, MO; Howell, MO; Oregon, MO; Ozark, MO; Phelps, MO; Shannon, MO; Texas, MO)
+[2025-05-19 23:13:00] Tornado Watch at (Douglas, MO; Laclede, MO; Maries, MO; Miller, MO; Pulaski, MO; Taney, MO; Webster, MO; Wright, MO)
+[2025-05-19 23:12:00] Severe Thunderstorm Warning at (Dickinson, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:11:00] Tornado Warning at (Cleburne, AR; Pope, AR; Searcy, AR; Stone, AR; Van Buren, AR).
+ Description: TORLZK
+
+The National Weather Service in Little Rock has issued a
+
+* Tornado Warning for...
+Southwestern Stone County in north central Arkansas...
+Southeastern Searcy County in north central Arkansas...
+Central Van Buren County in north central Arkansas...
+Northwestern Cleburne County in north central Arkansas...
+Northeastern Pope County in central Arkansas...
+
+* Until 1100 PM CDT.
+
+* At 1010 PM CDT, a severe thunderstorm capable of producing a
+tornado was located over Dabney, or 20 miles west of Clinton,
+moving east at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows, and vehicles will occur.  Tree
+damage is likely.
+
+* Locations impacted include...
+Rushing...                        Turkey Creek...
+Fairfield Bay Marina...           Rupert...
+Rocky Hill...                     Dennard...
+Dabney...                         Botkinburg...
+Crabtree...                       Shirley...
+Brewer...                         Mountain Man Trailhead...
+Smyrna...                         Edgemont...
+Elba...                           Fairfield Bay...
+Woolum...                         Chimes...
+Nogo...                           Clinton...
+----------------------------------------------
+[2025-05-19 23:08:00] Severe Thunderstorm Warning at (Cleburne, AR; Conway, AR; Faulkner, AR; Izard, AR; Pope, AR; Searcy, AR; Stone, AR; Van Buren, AR; Yell, AR)
+[2025-05-19 23:25:00] Tornado Watch at (Audrain, MO; Boone, MO; Callaway, MO; Cole, MO; Moniteau, MO; Monroe, MO; Osage, MO)
+[2025-05-19 23:25:00] Tornado Watch at (Bond, IL; Calhoun, IL; Clinton, IL; Fayette, IL; Greene, IL; Jersey, IL; Macoupin, IL; Madison, IL; Marion, IL; Monroe, IL; Montgomery, IL; Randolph, IL; St. Clair, IL; Washington, IL; Crawford, MO; Franklin, MO; Gasconade, MO; Iron, MO; Jefferson, MO; Lincoln, MO; Madison, MO; Montgomery, MO; Pike, MO; Ralls, MO; Reynolds, MO; St. Charles, MO; Ste. Genevieve, MO; St. Francois, MO; St. Louis, MO; Warren, MO; Washington, MO; St. Louis City, MO)
+[2025-05-19 23:26:00] Severe Thunderstorm Warning at (Dickinson, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:24:00] Tornado Warning at (Cleburne, AR; Stone, AR; Van Buren, AR).
+ Description: At 1024 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Woolum, or 12 miles west of Clinton, moving east at
+40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed. Damage
+to roofs, windows, and vehicles will occur.  Tree damage is
+likely.
+
+Locations impacted include...
+Edgemont...                       Rushing...
+Turkey Creek...                   Fairfield Bay...
+Rupert...                         Fox...
+Arlberg...                        Alread...
+Old Lexington...                  Botkinburg...
+Crabtree...                       Shirley...
+Brewer...                         Clinton...
+Greers Ferry...
+----------------------------------------------
+[2025-05-19 23:26:00] Severe Thunderstorm Warning at (Crawford, MO; Iron, MO; Reynolds, MO; Washington, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:23:00] Tornado Warning at (Montgomery, AR; Polk, AR; Scott, AR; Yell, AR).
+ Description: TORLZK
+
+The National Weather Service in Little Rock has issued a
+
+* Tornado Warning for...
+Southeastern Scott County in western Arkansas...
+Northeastern Polk County in western Arkansas...
+Southwestern Yell County in central Arkansas...
+Northern Montgomery County in western Arkansas...
+
+* Until 1115 PM CDT.
+
+* At 1022 PM CDT, a severe thunderstorm capable of producing a
+tornado was located near Opal, or 15 miles east of Mena, moving
+east at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows, and vehicles will occur.  Tree
+damage is likely.
+
+* Locations impacted include...
+Pine Ridge...                     Chula...
+Cherry Hill in Polk County...     Pencil Bluff...
+Gibbs...                          Sims...
+Oden...                           Story...
+Washita...                        Muddy Creek WMA...
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:20:00] Tornado Warning at (Franklin, MO; Jefferson, MO; Washington, MO).
+ Description: At 1020 PM CDT, a tornado producing storm was located near
+Richwoods, or 12 miles west of De Soto, moving north at 25 mph.
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+This tornado will be near...
+Richwoods around 1020 PM CDT.
+
+Other locations impacted by the tornado include Fletcher, Grubville,
+Oermann and Morse Mill.
+----------------------------------------------
+[2025-05-19 23:20:00] Tornado Watch at (Faulkner, AR; Independence, AR; Jackson, AR; Lawrence, AR; Randolph, AR; Sharp, AR; White, AR; Woodruff, AR)
+[2025-05-19 23:20:00] Tornado Watch at (Baxter, AR; Boone, AR; Cleburne, AR; Conway, AR; Fulton, AR; Garland, AR; Izard, AR; Johnson, AR; Logan, AR; Marion, AR; Montgomery, AR; Newton, AR; Perry, AR; Pike, AR; Polk, AR; Pope, AR; Scott, AR; Searcy, AR; Stone, AR; Van Buren, AR; Yell, AR)
+[2025-05-19 23:18:00] Severe Thunderstorm Warning at (Fannin, TX; Lamar, TX)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:17:00] Tornado Warning at (Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Central Washington County in east central Missouri...
+
+* Until 1100 PM CDT.
+
+* At 1017 PM CDT, a severe thunderstorm capable of producing a
+tornado was located 11 miles southwest of Potosi, moving north at
+40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Other locations impacted by the tornado include Belgrade, Shirley,
+Latty and Cadet.
+----------------------------------------------
+[2025-05-19 23:16:00] Severe Thunderstorm Warning at (Montgomery, AR; Polk, AR; Scott, AR; Yell, AR)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:30:00] Tornado Warning at (Crawford, MO; Iron, MO; Reynolds, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Southern Crawford County in east central Missouri...
+Southwestern Washington County in east central Missouri...
+Western Iron County in southeastern Missouri...
+Northern Reynolds County in southeastern Missouri...
+
+* Until 1115 PM CDT.
+
+* At 1030 PM CDT, severe thunderstorms capable of producing a
+tornado were located along a line from 12 miles west of
+Cherryville to 15 miles west of Reynolds, or along a line from 14
+miles southwest of Steelville to 42 miles southwest of Ironton,
+moving east at 55 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Steelville, Anthonies Mill, Reynolds, Viburnum, Bixby, Courtois,
+Oates, Cherryville, Belleview, Centerville, Dillard, Davisville,
+Black, Belgrade, Shirley, Corridon, Lesterville and Cook Station.
+
+This includes the following State Parks...
+Johnsons Shut-Ins State Park, Dillard Mill Historic Site and Taum
+Sauk Mountain State Park.
+----------------------------------------------
+[2025-05-19 23:29:00] Severe Thunderstorm Warning at (Jersey, IL; Madison, IL)
+[2025-05-19 23:29:00] Severe Thunderstorm Warning at (St. Charles, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:43:00] Tornado Warning at (Jefferson, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Jefferson County in east central Missouri...
+Northeastern Washington County in east central Missouri...
+
+* Until 1115 PM CDT.
+
+* At 1043 PM CDT, a severe thunderstorm capable of producing a
+tornado was located 7 miles northeast of Old Mines, or 7 miles
+southwest of De Soto, moving northeast at 60 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Arnold, Eureka, De Soto, Pevely, Hillsboro, Byrnes Mill, Cedar
+Hill, Antonia, High Ridge, Barnhart, Murphy, Oakville, Cedar Hill
+Lakes, Dittmer, House Springs, Horine, Imperial, Scotsdale,
+Parkdale and Kimmswick.
+
+This includes the following State Parks...
+Washington State Park, Mastodon Historic Site and Sandy Creek
+Covered Bridge Historic Site.
+
+This includes Interstate 55 in Missouri between exits 185 and 191.
+----------------------------------------------
+[2025-05-19 23:38:00] Severe Thunderstorm Warning at (Carter, MO; Ripley, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:43:00] Tornado Warning at (Jefferson, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Jefferson County in east central Missouri...
+Northeastern Washington County in east central Missouri...
+
+* Until 1115 PM CDT.
+
+* At 1043 PM CDT, a severe thunderstorm capable of producing a
+tornado was located 7 miles northeast of Old Mines, or 7 miles
+southwest of De Soto, moving northeast at 60 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Arnold, Eureka, De Soto, Pevely, Hillsboro, Byrnes Mill, Cedar
+Hill, Antonia, High Ridge, Barnhart, Murphy, Oakville, Cedar Hill
+Lakes, Dittmer, House Springs, Horine, Imperial, Scotsdale,
+Parkdale and Kimmswick.
+
+This includes the following State Parks...
+Washington State Park, Mastodon Historic Site and Sandy Creek
+Covered Bridge Historic Site.
+
+This includes Interstate 55 in Missouri between exits 185 and 191.
+----------------------------------------------
+[2025-05-19 23:38:00] Severe Thunderstorm Warning at (Carter, MO; Ripley, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:43:00] Tornado Warning at (Jefferson, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Jefferson County in east central Missouri...
+Northeastern Washington County in east central Missouri...
+
+* Until 1115 PM CDT.
+
+* At 1043 PM CDT, a severe thunderstorm capable of producing a
+tornado was located 7 miles northeast of Old Mines, or 7 miles
+southwest of De Soto, moving northeast at 60 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Arnold, Eureka, De Soto, Pevely, Hillsboro, Byrnes Mill, Cedar
+Hill, Antonia, High Ridge, Barnhart, Murphy, Oakville, Cedar Hill
+Lakes, Dittmer, House Springs, Horine, Imperial, Scotsdale,
+Parkdale and Kimmswick.
+
+This includes the following State Parks...
+Washington State Park, Mastodon Historic Site and Sandy Creek
+Covered Bridge Historic Site.
+
+This includes Interstate 55 in Missouri between exits 185 and 191.
+----------------------------------------------
+[2025-05-19 23:38:00] Severe Thunderstorm Warning at (Carter, MO; Ripley, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:47:00] Tornado Warning at (Crawford, MO; Franklin, MO; Gasconade, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Northern Crawford County in east central Missouri...
+Southwestern Franklin County in east central Missouri...
+Southern Gasconade County in east central Missouri...
+Western Washington County in east central Missouri...
+
+* Until 1130 PM CDT.
+
+* At 1047 PM CDT, severe thunderstorms capable of producing a
+tornado were located along a line from 6 miles south of Owensville
+to over Steelville, moving northeast at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Sullivan, Cuba, Owensville, Steelville, Bourbon, Anthonies Mill,
+Gerald, Bland, Rosebud, Leasburg, St. Cloud, Japan, Oak Hill and
+Canaan.
+
+This includes the following State Parks...
+Onondaga Cave State Park and Meramec State Park.
+
+This includes Interstate 44 in Missouri between exits 203 and 228.
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:43:00] Tornado Warning at (Jefferson, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Jefferson County in east central Missouri...
+Northeastern Washington County in east central Missouri...
+
+* Until 1115 PM CDT.
+
+* At 1043 PM CDT, a severe thunderstorm capable of producing a
+tornado was located 7 miles northeast of Old Mines, or 7 miles
+southwest of De Soto, moving northeast at 60 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Arnold, Eureka, De Soto, Pevely, Hillsboro, Byrnes Mill, Cedar
+Hill, Antonia, High Ridge, Barnhart, Murphy, Oakville, Cedar Hill
+Lakes, Dittmer, House Springs, Horine, Imperial, Scotsdale,
+Parkdale and Kimmswick.
+
+This includes the following State Parks...
+Washington State Park, Mastodon Historic Site and Sandy Creek
+Covered Bridge Historic Site.
+
+This includes Interstate 55 in Missouri between exits 185 and 191.
+----------------------------------------------
+[2025-05-19 23:43:00] Severe Thunderstorm Warning at (Greene, IL; Jersey, IL; Macoupin, IL; Madison, IL)
+[2025-05-19 23:41:00] Severe Thunderstorm Warning at (Dickinson, KS)
+[2025-05-19 23:38:00] Severe Thunderstorm Warning at (Carter, MO; Ripley, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:38:00] Tornado Warning at (Washington, MO).
+ Description: At 1038 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Old Mines, or near Potosi, moving north at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Other locations impacted by the tornado include Cadet.
+----------------------------------------------
+[2025-05-19 23:34:00] Severe Thunderstorm Warning at (Jersey, IL; Madison, IL)
+[2025-05-19 23:50:00] Severe Thunderstorm Warning at (Ellsworth, KS; McPherson, KS; Saline, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:47:00] Tornado Warning at (Crawford, MO; Franklin, MO; Gasconade, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Northern Crawford County in east central Missouri...
+Southwestern Franklin County in east central Missouri...
+Southern Gasconade County in east central Missouri...
+Western Washington County in east central Missouri...
+
+* Until 1130 PM CDT.
+
+* At 1047 PM CDT, severe thunderstorms capable of producing a
+tornado were located along a line from 6 miles south of Owensville
+to over Steelville, moving northeast at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Sullivan, Cuba, Owensville, Steelville, Bourbon, Anthonies Mill,
+Gerald, Bland, Rosebud, Leasburg, St. Cloud, Japan, Oak Hill and
+Canaan.
+
+This includes the following State Parks...
+Onondaga Cave State Park and Meramec State Park.
+
+This includes Interstate 44 in Missouri between exits 203 and 228.
+----------------------------------------------
+[2025-05-19 23:50:00] Severe Thunderstorm Warning at (Ellsworth, KS; McPherson, KS; Saline, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:52:00] Tornado Warning at (Jefferson, MO).
+ Description: At 1052 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Hillsboro, moving northeast at 60 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Arnold, Eureka, De Soto, Pevely, Hillsboro, Byrnes Mill, Cedar
+Hill, Antonia, High Ridge, Barnhart, Murphy, Oakville, Cedar Hill
+Lakes, House Springs, Dittmer, Horine, Imperial, Scotsdale,
+Parkdale and Kimmswick.
+
+This includes the following State Parks...
+Mastodon Historic Site and Sandy Creek Covered Bridge Historic Site.
+
+This includes Interstate 55 in Missouri between exits 180 and 191.
+----------------------------------------------
+[2025-05-19 23:51:00] Severe Thunderstorm Warning at (Cleburne, AR; Independence, AR; Stone, AR; Van Buren, AR; White, AR)
+[2025-05-19 23:50:00] Severe Thunderstorm Warning at (Ellsworth, KS; McPherson, KS; Saline, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:47:00] Tornado Warning at (Crawford, MO; Franklin, MO; Gasconade, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Northern Crawford County in east central Missouri...
+Southwestern Franklin County in east central Missouri...
+Southern Gasconade County in east central Missouri...
+Western Washington County in east central Missouri...
+
+* Until 1130 PM CDT.
+
+* At 1047 PM CDT, severe thunderstorms capable of producing a
+tornado were located along a line from 6 miles south of Owensville
+to over Steelville, moving northeast at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Sullivan, Cuba, Owensville, Steelville, Bourbon, Anthonies Mill,
+Gerald, Bland, Rosebud, Leasburg, St. Cloud, Japan, Oak Hill and
+Canaan.
+
+This includes the following State Parks...
+Onondaga Cave State Park and Meramec State Park.
+
+This includes Interstate 44 in Missouri between exits 203 and 228.
+----------------------------------------------
+[2025-05-19 23:44:00] Severe Thunderstorm Warning at (Fannin, TX; Lamar, TX)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:43:00] Tornado Warning at (Jefferson, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Jefferson County in east central Missouri...
+Northeastern Washington County in east central Missouri...
+
+* Until 1115 PM CDT.
+
+* At 1043 PM CDT, a severe thunderstorm capable of producing a
+tornado was located 7 miles northeast of Old Mines, or 7 miles
+southwest of De Soto, moving northeast at 60 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Arnold, Eureka, De Soto, Pevely, Hillsboro, Byrnes Mill, Cedar
+Hill, Antonia, High Ridge, Barnhart, Murphy, Oakville, Cedar Hill
+Lakes, Dittmer, House Springs, Horine, Imperial, Scotsdale,
+Parkdale and Kimmswick.
+
+This includes the following State Parks...
+Washington State Park, Mastodon Historic Site and Sandy Creek
+Covered Bridge Historic Site.
+
+This includes Interstate 55 in Missouri between exits 185 and 191.
+----------------------------------------------
+[2025-05-19 23:43:00] Severe Thunderstorm Warning at (Greene, IL; Jersey, IL; Macoupin, IL; Madison, IL)
+[2025-05-19 23:41:00] Severe Thunderstorm Warning at (Dickinson, KS)
+[2025-05-19 23:38:00] Severe Thunderstorm Warning at (Carter, MO; Ripley, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:38:00] Tornado Warning at (Washington, MO).
+ Description: At 1038 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Old Mines, or near Potosi, moving north at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Other locations impacted by the tornado include Cadet.
+----------------------------------------------
+[2025-05-19 23:38:00] Severe Thunderstorm Warning at (Clark, AR; Garland, AR; Hot Spring, AR; Montgomery, AR; Perry, AR; Pike, AR; Polk, AR; Scott, AR; Yell, AR)
+[2025-05-19 23:34:00] Severe Thunderstorm Warning at (Jersey, IL; Madison, IL)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:34:00] Tornado Warning at (Montgomery, AR; Yell, AR).
+ Description: At 1033 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Oden, or 13 miles northwest of Mount Ida, moving
+east at 40 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed. Damage
+to roofs, windows, and vehicles will occur.  Tree damage is
+likely.
+
+Locations impacted include...
+Chula...                          Pencil Bluff...
+Gibbs...                          Sims...
+Oden...                           Story...
+Washita...
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:30:00] Tornado Warning at (Crawford, MO; Iron, MO; Reynolds, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Southern Crawford County in east central Missouri...
+Southwestern Washington County in east central Missouri...
+Western Iron County in southeastern Missouri...
+Northern Reynolds County in southeastern Missouri...
+
+* Until 1115 PM CDT.
+
+* At 1030 PM CDT, severe thunderstorms capable of producing a
+tornado were located along a line from 12 miles west of
+Cherryville to 15 miles west of Reynolds, or along a line from 14
+miles southwest of Steelville to 42 miles southwest of Ironton,
+moving east at 55 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Steelville, Anthonies Mill, Reynolds, Viburnum, Bixby, Courtois,
+Oates, Cherryville, Belleview, Centerville, Dillard, Davisville,
+Black, Belgrade, Shirley, Corridon, Lesterville and Cook Station.
+
+This includes the following State Parks...
+Johnsons Shut-Ins State Park, Dillard Mill Historic Site and Taum
+Sauk Mountain State Park.
+----------------------------------------------
+[2025-05-19 23:29:00] Severe Thunderstorm Warning at (Jersey, IL; Madison, IL)
+[2025-05-19 23:29:00] Severe Thunderstorm Warning at (St. Charles, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:28:00] Tornado Warning at (Franklin, MO; Jefferson, MO).
+ Description: At 1028 PM CDT, a tornado producing storm was located near Lonedell,
+or 10 miles southwest of Cedar Hill, moving north at 35 mph.
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Other locations impacted by the tornado include Grubville, Morse
+Mill and Oermann.
+----------------------------------------------
+[2025-05-19 23:27:00] Tornado Watch at (Caldwell, MO; Carroll, MO; Clay, MO; Clinton, MO; Daviess, MO; DeKalb, MO; Gentry, MO; Jackson, MO; Johnson, MO; Lafayette, MO; Livingston, MO; Pettis, MO; Ray, MO; Saline, MO; Worth, MO)
+[2025-05-19 23:26:00] Severe Thunderstorm Warning at (Dickinson, KS)
+[2025-05-19 23:26:00] Severe Thunderstorm Warning at (Crawford, MO; Iron, MO; Reynolds, MO; Washington, MO)
+[2025-05-19 23:25:00] Tornado Watch at (Audrain, MO; Boone, MO; Callaway, MO; Cole, MO; Moniteau, MO; Monroe, MO; Osage, MO)
+[2025-05-19 23:25:00] Tornado Watch at (Bond, IL; Calhoun, IL; Clinton, IL; Fayette, IL; Greene, IL; Jersey, IL; Macoupin, IL; Madison, IL; Marion, IL; Monroe, IL; Montgomery, IL; Randolph, IL; St. Clair, IL; Washington, IL; Crawford, MO; Franklin, MO; Gasconade, MO; Iron, MO; Jefferson, MO; Lincoln, MO; Madison, MO; Montgomery, MO; Pike, MO; Ralls, MO; Reynolds, MO; St. Charles, MO; Ste. Genevieve, MO; St. Francois, MO; St. Louis, MO; Warren, MO; Washington, MO; St. Louis City, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:24:00] Tornado Warning at (Cleburne, AR; Stone, AR; Van Buren, AR).
+ Description: At 1024 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Woolum, or 12 miles west of Clinton, moving east at
+40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed. Damage
+to roofs, windows, and vehicles will occur.  Tree damage is
+likely.
+
+Locations impacted include...
+Edgemont...                       Rushing...
+Turkey Creek...                   Fairfield Bay...
+Rupert...                         Fox...
+Arlberg...                        Alread...
+Old Lexington...                  Botkinburg...
+Crabtree...                       Shirley...
+Brewer...                         Clinton...
+Greers Ferry...
+----------------------------------------------
+[2025-05-19 23:57:00] Tornado Watch at (Benton, AR; Carroll, AR; Crawford, AR; Franklin, AR; Madison, AR; Sebastian, AR; Washington, AR; Adair, OK; Cherokee, OK; Delaware, OK; Haskell, OK; Latimer, OK; Le Flore, OK; Pittsburg, OK; Pushmataha, OK; Sequoyah, OK)
+[2025-05-19 23:57:00] Tornado Watch at (Choctaw, OK)
+[2025-05-19 23:56:00] Severe Thunderstorm Warning at (Adams, IL; Brown, IL; Pike, IL)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:54:00] Tornado Warning at (Cleburne, AR; Stone, AR; Van Buren, AR).
+ Description: The tornado threat has diminished and the Tornado Warning has been
+cancelled. However, large hail and damaging winds remain likely and a
+Severe Thunderstorm Warning remains in effect for the area.  However
+gusty winds and heavy rain are still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until 200 AM CDT for north central
+Arkansas.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will relay your report to the National Weather Service
+Little Rock.
+----------------------------------------------
+[2025-05-19 23:53:00] Severe Thunderstorm Warning at (Dickinson, KS; Geary, KS)
+[2025-05-19 23:53:00] Severe Thunderstorm Warning at (Calhoun, IL; Pike, IL; Pike, MO)
+[2025-05-19 23:56:00] Severe Thunderstorm Warning at (Cleburne, AR; Conway, AR; Faulkner, AR; Izard, AR; Pope, AR; Searcy, AR; Stone, AR; Van Buren, AR; Yell, AR)
+[2025-05-19 23:59:00] Severe Thunderstorm Warning at (Dent, MO; Howell, MO; Oregon, MO; Shannon, MO; Texas, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-19 23:59:00] Tornado Warning at (Jefferson, MO).
+ Description: At 1059 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 5 miles northeast of Hillsboro, moving northeast at 60
+mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Arnold, Eureka, De Soto, Pevely, Hillsboro, Byrnes Mill, Antonia,
+Cedar Hill, High Ridge, Barnhart, Murphy, Oakville, Cedar Hill
+Lakes, House Springs, Horine, Dittmer, Imperial, Scotsdale,
+Parkdale and Kimmswick.
+
+This includes the following State Parks...
+Mastodon Historic Site and Sandy Creek Covered Bridge Historic Site.
+
+This includes Interstate 55 in Missouri between exits 185 and 191.
+----------------------------------------------
+[2025-05-20 00:00:00] Tornado Watch at (Baxter, AR; Boone, AR; Cleburne, AR; Conway, AR; Faulkner, AR; Fulton, AR; Garland, AR; Independence, AR; Izard, AR; Jackson, AR; Johnson, AR; Lawrence, AR; Logan, AR; Marion, AR; Montgomery, AR; Newton, AR; Perry, AR; Pike, AR; Polk, AR; Pope, AR; Randolph, AR; Scott, AR; Searcy, AR; Sharp, AR; Stone, AR; Van Buren, AR; White, AR; Woodruff, AR; Yell, AR)
+[2025-05-20 00:00:00] Tornado Watch at (Lonoke, AR; Prairie, AR; Pulaski, AR; Saline, AR)
+[2025-05-20 00:01:00] Severe Thunderstorm Warning at (Harvey, KS; Kingman, KS; Reno, KS; Sedgwick, KS)
+[2025-05-20 00:01:00] Tornado Watch at (Dent, MO; Howell, MO; Oregon, MO; Ozark, MO; Phelps, MO; Shannon, MO; Texas, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:03:00] Tornado Warning at (Calhoun, IL; Pike, IL; Pike, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Northwestern Calhoun County in southwestern Illinois...
+Southeastern Pike County in west central Illinois...
+Central Pike County in northeastern Missouri...
+
+* Until 1145 PM CDT.
+
+* At 1103 PM CDT, a severe thunderstorm capable of producing a
+tornado was located over Louisiana, moving northeast at 25 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Pittsfield, Louisiana, Pleasant Hill, Atlas, Clarksville, Pike,
+Independence, Martinsburg, Nebo, Pearl, Time, Summer Hill, New
+Hartford and Rockport.
+
+This includes Interstate 72 near exit 31.
+----------------------------------------------
+[2025-05-20 00:06:00] Severe Thunderstorm Warning at (Dickinson, KS; Geary, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:07:00] Tornado Warning at (Franklin, MO; Iron, MO; St. Francois, MO; Washington, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Franklin County in east central Missouri...
+Washington County in east central Missouri...
+Northeastern Iron County in southeastern Missouri...
+Western Saint Francois County in southeastern Missouri...
+
+* Until 1145 PM CDT.
+
+* At 1107 PM CDT, severe thunderstorms capable of producing a
+tornado were located along a line from 6 miles north of Gerald to
+7 miles north of Ellington, or along a line from 11 miles
+southwest of New Haven to 25 miles southwest of Ironton, moving
+east at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Washington, Union, Sullivan, St. Clair, Potosi, Bismarck, Ironton,
+Leadwood, Villa Ridge, Gray Summit, Pilot Knob, Iron Mountain
+Lake, Arcadia, Irondale, Parkway, Mineral Point, Miramiguoa Park,
+Richwoods, Old Mines and Lonedell.
+
+This includes the following State Parks...
+Washington State Park, Fort Davidson Historic Site, Elephant Rocks
+State Park, Robertsville State Park and Meramec State Park.
+
+This includes Interstate 44 in Missouri between exits 230 and 253.
+----------------------------------------------
+[2025-05-20 00:07:00] Severe Thunderstorm Warning at (Lamar, TX)
+[2025-05-20 00:07:00] Severe Thunderstorm Warning at (Fannin, TX)
+[2025-05-20 00:08:00] Severe Thunderstorm Warning at (Howard, AR; Sevier, AR)
+[2025-05-20 00:09:00] Severe Thunderstorm Warning at (Carter, MO; Ripley, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:10:00] Tornado Warning at (Monroe, IL; Jefferson, MO; St. Louis, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Northwestern Monroe County in southwestern Illinois...
+Northeastern Jefferson County in east central Missouri...
+Southwestern Saint Louis County in east central Missouri...
+
+* Until midnight CDT.
+
+* At 1110 PM CDT, a severe thunderstorm capable of producing a
+tornado was located over Hillsboro, moving northeast at 30 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Chesterfield, Wildwood, Ballwin, Kirkwood, Arnold, Manchester,
+Crestwood, Festus, Eureka, Columbia, Ellisville, Sunset Hills, Des
+Peres, Valley Park, Pevely, Dupo, Fenton, Herculaneum, Hillsboro
+and Byrnes Mill.
+
+This includes the following State Parks...
+Castlewood State Park, Mastodon Historic Site, Sandy Creek Covered
+Bridge Historic Site and Gov. Dunklin's Grave Historic Site.
+
+This includes the following highways...
+Interstate 44 in Missouri between exits 266 and 277.
+Interstate 55 in Missouri between exits 178 and 191.
+----------------------------------------------
+[2025-05-20 00:11:00] Severe Thunderstorm Warning at (Lamar, TX)
+[2025-05-20 00:11:00] Severe Thunderstorm Warning at (Conway, AR; Faulkner, AR; Perry, AR; Pope, AR; Yell, AR)
+[2025-05-20 00:12:00] Severe Thunderstorm Warning at (Ellsworth, KS; McPherson, KS; Saline, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:12:00] Tornado Warning at (Howard, AR; Sevier, AR).
+ Description: TORSHV
+
+The National Weather Service in Shreveport has issued a
+
+* Tornado Warning for...
+North central Sevier County in southwestern Arkansas...
+Northern Howard County in southwestern Arkansas...
+
+* Until 1130 PM CDT.
+
+* At 1111 PM CDT, a severe thunderstorm capable of producing a
+tornado was located near Umpire, moving northeast at 50 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows, and vehicles will occur.  Tree
+damage is likely.
+
+* This dangerous storm will be near...
+Umpire around 1115 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Lebanon and Burg.
+----------------------------------------------
+[2025-05-20 00:12:00] Severe Thunderstorm Warning at (Greene, IL; Jersey, IL; Macoupin, IL; Madison, IL)
+[2025-05-20 00:13:00] Severe Thunderstorm Warning at (Dickinson, KS; Geary, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:14:00] Tornado Warning at (Franklin, MO).
+ Description: At 1114 PM CDT, severe thunderstorms capable of producing a tornado
+were located along a line from near Beaufort to over Anthonies Mill,
+or along a line from 13 miles north of Sullivan to over Anthonies
+Mill, moving northeast at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Sullivan, Gerald and Japan.
+
+This includes the following State Parks...
+Meramec State Park.
+
+This includes Interstate 44 in Missouri between exits 225 and 228.
+----------------------------------------------
+[2025-05-20 00:18:00] Severe Thunderstorm Warning at (Calhoun, IL; Pike, IL)
+[2025-05-20 00:18:00] Severe Thunderstorm Warning at (Pike, MO)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:19:00] Tornado Warning at (Pike, IL).
+ Description: At 1119 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Pleasant Hill, or 8 miles southwest of Pittsfield,
+moving northeast at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Pittsfield, Pleasant Hill, Atlas, Independence, Martinsburg, Time,
+New Hartford, Summer Hill and Rockport.
+
+This includes Interstate 72 near exit 31.
+----------------------------------------------
+[2025-05-20 00:21:00] Severe Thunderstorm Warning at (Adams, IL; Brown, IL; Pike, IL)
+[2025-05-20 00:22:00] Severe Thunderstorm Warning at (Carter, MO; Ripley, MO)
+[2025-05-20 00:22:00] Severe Thunderstorm Warning at (McPherson, KS; Saline, KS)
+[2025-05-20 00:23:00] Severe Thunderstorm Warning at (McCurtain, OK; Red River, TX)
+[2025-05-20 00:24:00] Tornado Watch at (Bond, IL; Calhoun, IL; Clinton, IL; Fayette, IL; Greene, IL; Jersey, IL; Macoupin, IL; Madison, IL; Marion, IL; Monroe, IL; Montgomery, IL; Randolph, IL; St. Clair, IL; Washington, IL; Franklin, MO; Iron, MO; Jefferson, MO; Lincoln, MO; Madison, MO; Reynolds, MO; St. Charles, MO; Ste. Genevieve, MO; St. Francois, MO; St. Louis, MO; Warren, MO; Washington, MO; St. Louis City, MO)
+[2025-05-20 00:24:00] Tornado Watch at (Crawford, MO; Gasconade, MO; Montgomery, MO; Pike, MO; Ralls, MO)
+[2025-05-20 00:27:00] Severe Thunderstorm Warning at (Cleburne, AR; Independence, AR; Stone, AR; White, AR)
+[2025-05-20 00:27:00] Severe Thunderstorm Warning at (Van Buren, AR)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:28:00] Tornado Warning at (Jefferson, MO; St. Louis, MO).
+ Description: At 1128 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Antonia, moving northeast at 30 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Kirkwood, Arnold, Manchester, Crestwood, Sunset Hills, Des Peres,
+Valley Park, Pevely, Fenton, Herculaneum, Byrnes Mill, Lakeshire,
+Antonia, Murphy, Barnhart, High Ridge, Oakville, Mehlville, Affton
+and Lemay.
+
+This includes the following State Parks...
+Mastodon Historic Site, Sandy Creek Covered Bridge Historic Site and
+Gov. Dunklin's Grave Historic Site.
+
+This includes the following highways...
+Interstate 44 in Missouri between exits 272 and 277.
+Interstate 55 in Missouri between exits 180 and 191.
+----------------------------------------------
+[2025-05-20 00:28:00] Severe Thunderstorm Warning at (Butler, KS; Harvey, KS; Sedgwick, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:28:00] Tornado Warning at (Franklin, MO).
+ Description: The storms which prompted the warning have moved out of the area.
+Therefore, the warning will be allowed to expire.
+----------------------------------------------
+[2025-05-20 00:31:00] Severe Thunderstorm Warning at (Brown, IL)
+[2025-05-20 00:31:00] Severe Thunderstorm Warning at (Adams, IL; Pike, IL)
+[2025-05-20 00:30:00] Severe Thunderstorm Warning at (Howard, AR; Sevier, AR)
+[2025-05-20 00:32:00] Severe Thunderstorm Warning at (McPherson, KS; Saline, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:33:00] Tornado Warning at (Jefferson, MO; Ste. Genevieve, MO; St. Francois, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Southern Jefferson County in east central Missouri...
+Sainte Genevieve County in southeastern Missouri...
+Saint Francois County in southeastern Missouri...
+
+* Until 1215 AM CDT.
+
+* At 1133 PM CDT, severe thunderstorms capable of producing a
+tornado were located along a line from over Old Mines to over Iron
+Mountain Lake, or along a line from 7 miles north of Potosi to
+near Ironton, moving east at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* This tornado will be near...
+Bismarck around 1135 PM CDT.
+Park Hills, Leadwood, Bonne Terre and Desloge around 1140 PM CDT.
+
+Other locations impacted by the tornado include Frankclay, Doe Run,
+Blackwell, Leadington, Valles Mill, French Village, Libertyville,
+Victoria, River Aux Vases and Minnith.
+
+This includes the following State Parks...
+St. Joe State Park, St. Francois State Park, Hawn State Park, Felix
+Valle House State Park and Missouri Mines Historic Site.
+
+This includes Interstate 55 in Missouri between exits 141 and 175.
+----------------------------------------------
+[2025-05-20 00:33:00] Severe Thunderstorm Warning at (Pike, IL)
+[2025-05-20 00:33:00] Severe Thunderstorm Warning at (Calhoun, IL)
+[2025-05-20 00:36:00] Severe Thunderstorm Warning at (Schuyler, IL)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:37:00] Tornado Warning at (Franklin, MO; Iron, MO; St. Francois, MO; Washington, MO).
+ Description: At 1137 PM CDT, severe thunderstorms capable of producing a tornado
+were located along a line from over Marthasville to over Glover, or
+along a line from 7 miles north of Washington to 7 miles south of
+Ironton, moving northeast at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Washington, Union, St. Clair, Potosi, Bismarck, Ironton, Leadwood,
+Villa Ridge, Gray Summit, Pilot Knob, Iron Mountain Lake, Arcadia,
+Irondale, Parkway, Mineral Point, Richwoods, Old Mines, Lonedell,
+Beaufort and Iron Mountain.
+
+This includes the following State Parks...
+Washington State Park, Fort Davidson Historic Site, Elephant Rocks
+State Park and Robertsville State Park.
+
+This includes Interstate 44 in Missouri between exits 239 and 253.
+----------------------------------------------
+[2025-05-20 00:37:00] Severe Thunderstorm Warning at (Harvey, KS; Sedgwick, KS)
+[2025-05-20 00:37:00] Severe Thunderstorm Warning at (Kingman, KS; Reno, KS)
+[2025-05-20 00:39:00] Severe Thunderstorm Warning at (Parker, TX; Tarrant, TX)
+[2025-05-20 00:39:00] Severe Thunderstorm Warning at (Madison, MO)
+[2025-05-20 00:40:00] Severe Thunderstorm Warning at (Atoka, OK; Bryan, OK; Johnston, OK; Marshall, OK)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:44:00] Tornado Warning at (Madison, MO).
+ Description: TORLSX
+
+The National Weather Service in St Louis has issued a
+
+* Tornado Warning for...
+Madison County in southeastern Missouri...
+
+* Until 1230 AM CDT.
+
+* At 1144 PM CDT, severe thunderstorms capable of producing a
+tornado were located along a line from over Roselle to 7 miles
+southwest of Saco, or along a line from 5 miles southeast of
+Ironton to 23 miles southwest of Fredericktown, moving northeast
+at 50 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught
+without shelter. Mobile homes will be damaged or
+destroyed. Damage to roofs, windows and vehicles will
+occur. Tree damage is likely.
+
+* Locations impacted include...
+Fredericktown, Junction City, Cobalt, Marquand, Saco, Buckhorn,
+Roselle, Catherine Place and Mine La Motte.
+----------------------------------------------
+[2025-05-20 00:45:00] Severe Thunderstorm Warning at (Cooke, TX; Fannin, TX; Grayson, TX)
+[2025-05-20 00:46:00] Severe Thunderstorm Warning at (McPherson, KS; Saline, KS)
+[2025-05-20 00:47:00] Severe Thunderstorm Warning at (Lamar, TX)
+[2025-05-20 00:51:00] Severe Thunderstorm Warning at (Lamar, TX)
+[2025-05-20 00:53:00] Severe Thunderstorm Warning at (Brown, IL)
+[2025-05-20 00:52:00] Severe Thunderstorm Warning at (Conway, AR; Faulkner, AR; Perry, AR; Pope, AR; Yell, AR)
+[2025-05-20 00:57:00] Severe Thunderstorm Warning at (Butler, KS; Chase, KS; Harvey, KS; McPherson, KS; Marion, KS; Saline, KS)
+[2025-05-20 00:59:00] Severe Thunderstorm Warning at (Schuyler, IL)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 00:59:00] Tornado Warning at (Jefferson, MO; Ste. Genevieve, MO; St. Francois, MO).
+ Description: At 1159 PM CDT, severe thunderstorms capable of producing a tornado
+were located along a line from near Olympian Village to 5 miles
+southwest of Weingarten, or along a line from 8 miles southeast of
+De Soto to 8 miles northeast of Farmington, moving northeast at 45
+mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+This tornado will be near...
+Knob Lick around 1145 PM CDT.
+
+Other locations impacted by the tornado include Valles Mill, French
+Village, Victoria and River Aux Vases.
+
+This includes the following State Parks...
+Hawn State Park and Felix Valle House State Park.
+
+This includes Interstate 55 in Missouri between exits 141 and 175.
+----------------------------------------------
+[2025-05-20 00:58:00] Severe Thunderstorm Warning at (Fannin, TX; Grayson, TX)
+[2025-05-20 00:58:00] Severe Thunderstorm Warning at (Cooke, TX)
+[2025-05-20 01:00:00] Tornado Watch at (Choctaw, OK)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 01:00:00] Tornado Warning at (Madison, MO).
+ Description: At midnight CDT, severe thunderstorms capable of producing a tornado
+were located along a line from over Fredericktown to near Buckhorn,
+or along a line from over Fredericktown to 11 miles south of
+Fredericktown, moving northeast at 50 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Locations impacted include...
+Fredericktown, Junction City, Cobalt, Marquand, Buckhorn,
+Catherine Place and Mine La Motte.
+----------------------------------------------
+[2025-05-20 01:00:00] Severe Thunderstorm Warning at (Butler, KS; Harvey, KS; Sedgwick, KS)
+[2025-05-20 01:01:00] Severe Thunderstorm Warning at (Pike, IL)
+[2025-05-20 01:02:00] Tornado Watch at (Atoka, OK; Bryan, OK)
+[2025-05-20 01:02:00] Severe Thunderstorm Warning at (Dickinson, KS)
+[2025-05-20 01:03:00] Severe Thunderstorm Warning at (Bollinger, MO; Cape Girardeau, MO; Perry, MO)
+[2025-05-20 01:04:00] Severe Thunderstorm Warning at (Tarrant, TX)
+[2025-05-20 01:04:00] Severe Thunderstorm Warning at (Parker, TX)
+[2025-05-20 01:04:00] Severe Thunderstorm Warning at (McCurtain, OK; Red River, TX)
+[2025-05-20 01:05:00] Severe Thunderstorm Warning at (Butler, KS; Chase, KS; Harvey, KS; McPherson, KS; Marion, KS; Saline, KS)
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 01:06:00] Tornado Warning at (Jefferson, MO; Ste. Genevieve, MO).
+ Description: At 1206 AM CDT, severe thunderstorms capable of producing a tornado
+were located along a line from 7 miles south of Crystal City to over
+Weingarten, or along a line from 7 miles south of Crystal City to 11
+miles southwest of Ste. Genevieve, moving northeast at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows and vehicles will occur. Tree
+damage is likely.
+
+Other locations impacted by the tornado include River Aux Vases.
+
+This includes the following State Parks...
+Hawn State Park and Felix Valle House State Park.
+
+This includes Interstate 55 in Missouri between exits 141 and 174.
+----------------------------------------------
+
+----------------------------------------------
+EMERGENCY ALERT:
+[2025-05-20 22:07:00] Tornado Warning at (DeKalb, AL; Marshall, AL).
+ Description: At 906 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Guntersville, moving east at 50 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed. Damage
+to roofs, windows, and vehicles will occur.  Tree damage is
+likely.
+
+This dangerous storm will be near...
+Albertville and Guntersville around 910 PM CDT.
+Crossville and Geraldine around 920 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+McVille, High Point, Lakeview, Hopewell, Guest, Columbus City,
+Skirum, Lake Guntersville St Park, Lebanon, and Arona.
+----------------------------------------------
+[2025-05-21 15:10:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Nassau, FL)
+[2025-05-21 14:56:00] Tornado Watch at (Tyler, WV)
+[2025-05-21 14:54:00] Tornado Watch at (Tyler, WV)
+[2025-05-21 14:43:00] Tornado Watch at (Belmont, OH; Carroll, OH; Columbiana, OH; Guernsey, OH; Harrison, OH; Jefferson, OH; Monroe, OH; Noble, OH; Tuscarawas, OH; Allegheny, PA; Beaver, PA; Butler, PA; Fayette, PA; Greene, PA; Lawrence, PA; Washington, PA; Westmoreland, PA; Brooke, WV; Hancock, WV; Marion, WV; Marshall, WV; Monongalia, WV; Ohio, WV; Preston, WV; Wetzel, WV)
+[2025-05-21 15:10:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Nassau, FL)
+[2025-05-21 14:56:00] Tornado Watch at (Tyler, WV)
+[2025-05-21 14:54:00] Tornado Watch at (Tyler, WV)
+[2025-05-21 15:10:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Nassau, FL)
+[2025-05-21 14:56:00] Tornado Watch at (Tyler, WV)
+[2025-05-21 14:54:00] Tornado Watch at (Tyler, WV)
+[2025-05-21 15:10:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Nassau, FL)
+[2025-05-21 14:56:00] Tornado Watch at (Tyler, WV)
+[2025-05-21 15:10:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Nassau, FL)
+[2025-05-21 14:56:00] Tornado Watch at (Tyler, WV)
+[2025-05-21 15:10:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Duval, FL)
+[2025-05-21 15:03:00] Severe Thunderstorm Warning at (Nassau, FL)
+[2025-05-21 14:56:00] Tornado Watch at (Tyler, WV)
+[2025-05-21 23:43:00] Severe Thunderstorm Warning at (Barry, MO; McDonald, MO; Newton, MO)
+[2025-05-21 23:43:00] Severe Thunderstorm Warning at (Barry, MO; McDonald, MO; Newton, MO)
